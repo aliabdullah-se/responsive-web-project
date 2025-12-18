@@ -445,6 +445,7 @@ header nav a {
 .product-card img {
     width: 100%; /* Make image responsive */
     height: 200px; /* Force a consistent height */
+    /* Fixed-height images can lose edge detail as the card width changes. */
     object-fit: cover; /* Prevents image stretching */
 }
 
