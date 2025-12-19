@@ -417,6 +417,7 @@ header nav a {
 }
 
 /* Change the '+' to a '–' */
+/* Derive the icon from the same radio as the panel to keep the two states in sync. */
 .accordion-input:checked ~ .accordion-title::after {
     content: '–';
 }
