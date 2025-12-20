@@ -401,6 +401,8 @@ header nav a {
     max-height: 0; /* This is the key: it's hidden */
     overflow: hidden;
     background-color: var(--white);
+    /* Vertical padding here would stay visible at zero content height. The paragraph carries */
+    /* the bottom spacing instead. */
     padding: 0 1.5rem;
     transition: max-height 0.3s ease-out, padding 0.3s ease-out;
 }
