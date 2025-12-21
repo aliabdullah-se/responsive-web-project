@@ -345,6 +345,8 @@ header nav a {
         box-shadow: none;
     }
     
+    /* The earlier tablet rule supplies display:flex. This rule overrides the mobile column */
+    /* direction. */
     header nav ul {
         flex-direction: row;
     }
