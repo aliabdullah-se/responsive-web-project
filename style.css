@@ -322,6 +322,7 @@ header nav ul li {
 }
 
 header nav a {
+    /* Put padding on the link itself so the whole row responds to a tap. */
     display: block;
     padding: 1rem;
 }
