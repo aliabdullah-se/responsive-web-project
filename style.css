@@ -290,6 +290,7 @@ main section {
     position: absolute;
 }
 
+/* The outer strokes use the center bar as their origin. Keep their offsets equal and opposite. */
 .nav-toggle-label span::before {
     content: '';
     top: -8px;
