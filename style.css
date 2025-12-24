@@ -262,6 +262,7 @@ main section {
 .smart-form select:focus,
 .smart-form textarea:focus,
 .smart-form .submit-button:focus {
+    /* The outline paints outside the control without shifting neighboring fields. */
     outline: 3px solid var(--primary-color);
     border-color: var(--primary-color);
 }
