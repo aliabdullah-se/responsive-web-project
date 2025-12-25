@@ -186,6 +186,8 @@ main section {
 /* --- Hide the original inputs --- */
 .smart-form input[type="radio"],
 .smart-form input[type="checkbox"] {
+    /* Hidden inputs leave the tab order. Test keyboard access separately from clicking their */
+    /* labels. */
     display: none; /* Hide them! */
 }
 
