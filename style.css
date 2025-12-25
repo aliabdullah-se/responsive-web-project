@@ -166,6 +166,7 @@ main section {
     font-size: 1rem;
 }
 
+/* Reset the fieldset frame and inset to align grouped options with the other controls. */
 .smart-form fieldset {
     border: none;
     padding: 0;
