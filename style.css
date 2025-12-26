@@ -149,6 +149,7 @@ main section {
 }
 
 .smart-form label {
+    /* A block label reserves its own line even when the control could fit beside it. */
     display: block;
     margin-bottom: 0.5rem;
     font-weight: bold;
