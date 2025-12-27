@@ -116,6 +116,7 @@ main section {
 
     /* Contain the content on very wide screens */
     header, main {
+        /* Both wrappers share a width limit to align the logo and content on wide screens. */
         max-width: 1200px;
         margin: 0 auto;
     }
