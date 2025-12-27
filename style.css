@@ -101,6 +101,7 @@ main section {
     }
 
     header nav ul li {
+        /* The tablet links now sit side by side. Move their spacing onto the horizontal axis. */
         margin-bottom: 0;
         margin-left: 1.5rem;
     }
