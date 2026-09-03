@@ -409,6 +409,7 @@ header nav a {
 
 /* The checked radio reveals its panel through the sibling selector. */
 .accordion-input:checked ~ .accordion-content {
+    /* Hidden overflow still applies when open. Check longer feature copy at phone widths against this cap. */
     max-height: 500px; /* Reveal the content */
     padding: 0 1.5rem;
 }
