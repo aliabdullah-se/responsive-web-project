@@ -335,6 +335,7 @@ header nav a {
         display: none;
     }
 
+    /* Return the menu to the header's flex layout and release the mobile overlay's full-width constraint. */
     header nav {
         display: block;
         position: static;
