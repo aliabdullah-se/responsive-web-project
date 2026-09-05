@@ -228,7 +228,7 @@ main section {
 /* Create the "dot" for the radio button */
 .smart-form input[type="radio"]:checked + label::before {
     background-color: var(--primary-color);
-    /* We can add a dot using an "inset" box-shadow */
+    /* The inset ring leaves a dot of background color in the center without changing the control's size. */
     box-shadow: inset 0 0 0 4px var(--white);
 }
 
