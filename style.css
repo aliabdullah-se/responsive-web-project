@@ -158,6 +158,7 @@ main section {
 .smart-form input[type="email"],
 .smart-form select,
 .smart-form textarea {
+    /* The global border-box rule includes padding and borders in this width, even on narrow screens. */
     width: 100%;
     padding: 0.8rem;
     border: 1px solid #ccc;
