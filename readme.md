@@ -15,6 +15,13 @@ Clone the repository and open [`index.html`](index.html) in a browser. The page 
 - **Product gallery.** The product cards use a single column on narrow screens and a grid on wider screens.
 - **Pre-order form.** The form demonstrates native field validation and CSS-styled choices. It is a front-end demo with a placeholder submission target.
 
+## Preview checklist
+
+1. Resize from 767 to 768 CSS pixels. Check that the mobile menu gives way to persistent navigation.
+2. Cross the 1024 px breakpoint and inspect the gallery spacing. Repeat at a narrow phone width and check for horizontal overflow.
+3. Select two feature headings in succession. Only the most recent panel should stay open.
+4. Leave a required field empty and attempt submission to inspect the browser validation message. Use sample values only.
+
 ## Project files
 
 | Path | Purpose |
