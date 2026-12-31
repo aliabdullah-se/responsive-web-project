@@ -1,8 +1,10 @@
 # Nexus Electronics
 
+![Mobile · Compact menu  /  From 768 px · Full navigation  /  From 1024 px · Wide gallery](.github/images/guide.svg)
+
 A responsive product landing page for the fictional Nexus Orb smart speaker. This university assignment uses HTML and CSS for its page layout and interactions.
 
-[Live demo](https://aliabdullah-se.github.io/responsive-web-project/)
+[Live demo](https://aliabdullah-se.github.io/responsive-web-project/) · [**Download the offline site**](https://github.com/aliabdullah-se/responsive-web-project/releases/tag/v1.0.0)
 
 ## Run locally
 
@@ -14,6 +16,14 @@ Clone the repository and open [`index.html`](index.html) in a browser. The page 
 - **Feature accordion.** The feature panels share a radio group, so selecting one changes the open panel.
 - **Product gallery.** The product cards use a single column on narrow screens and a grid on wider screens.
 - **Pre-order form.** The form demonstrates native field validation and CSS-styled choices. It is a front-end demo with a placeholder submission target.
+
+## Product gallery
+
+| Midnight Black | Stellar Silver |
+| --- | --- |
+| <img src="assets/product-black.jpg" alt="Midnight Black speaker artwork" width="310"> | <img src="assets/product-silver.jpg" alt="Stellar Silver speaker artwork" width="310"> |
+
+Follow the section links in [index.html](index.html) to the gallery and pre-order form. In [style.css](style.css), compare the base layout with the two minimum-width media queries. The navigation checkbox and accordion radio buttons store the interaction state without JavaScript.
 
 ## Preview checklist
 
