@@ -6,6 +6,14 @@ A responsive product landing page for the fictional Nexus Orb smart speaker. Thi
 
 [Live demo](https://aliabdullah-se.github.io/responsive-web-project/) · [**Download the offline site**](https://github.com/aliabdullah-se/responsive-web-project/releases/tag/v1.0.0)
 
+## Page preview
+
+<img src=".github/images/desktop.png" alt="Nexus page at desktop width with full navigation, a blue hero section and the feature accordion" width="100%">
+
+<img src=".github/images/mobile.png" alt="Nexus page at a narrow width with a hamburger menu and centered hero text" width="320">
+
+The same page at 1280 px and 500 px wide.
+
 ## Run locally
 
 Clone the repository and open [`index.html`](index.html) in a browser. The page loads its stylesheet and product images from the checkout.
