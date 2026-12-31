@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title">
+<title id="title">Mobile · Compact menu  /  From 768 px · Full navigation  /  From 1024 px · Wide gallery</title>
+<rect width="1000" height="142" rx="16" fill="#192537"/>
+<path d="M32 1H968" stroke="#8dd5ff" stroke-width="2" opacity=".7"/>
+<g transform="translate(34 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#8dd5ff" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M6 2H18V22H6ZM10 18H14" fill="none" stroke="#8dd5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Mobile</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Compact menu</text></g>
+<path d="M301 38V104" stroke="#405369"/>
+</g>
+<g transform="translate(362 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#8dd5ff" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M2 4H22V17H2ZM12 17V21M7 21H17" fill="none" stroke="#8dd5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">From 768 px</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Full navigation</text></g>
+<path d="M301 38V104" stroke="#405369"/>
+</g>
+<g transform="translate(690 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#8dd5ff" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M3 4H21V20H3ZM3 17L9 11L13 15L16 12L21 17M16 8H16.1" fill="none" stroke="#8dd5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">From 1024 px</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Wide gallery</text></g>
+</g>
+</svg>
